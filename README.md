@@ -1,5 +1,4 @@
 # B-TLe Loc
-Note that certain proprietary sections of code have been omitted whilst the paper is in the review period
 
 ## Installation instructions
 Install Anaconda3 if you haven't done so already
